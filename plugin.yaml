@@ -1,0 +1,13 @@
+name: silkcompute
+kind: model-provider
+version: "0.1.0"
+description: Use Silk Compute's uncensored models in Hermes Agent. The plugin loads the model list, context windows, image support, reasoning levels, and credit balance from Silk Compute.
+author: Silk Compute
+license: MIT
+homepage: https://silkcompute.com
+requires_hermes: ">=1.0.0"
+requires_env:
+  - name: SILK_API_KEY
+    description: Silk Compute API key
+    secret: true
+    url: https://platform.silkcompute.com/api-keys
