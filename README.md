@@ -14,7 +14,7 @@ You can also set `SILK_API_KEY` in your shell and start a chat:
 
 ```bash
 export SILK_API_KEY=sk-...
-hermes --provider silkcompute -m deepseek-v4.1-flash-1017-uncensored
+hermes --provider silkcompute -m deepseek-v4.1-flash-1214-uncensored
 ```
 
 Use `/model` to switch models. Use `/reasoning` to set the reasoning level to `none`, `low`, `high`, or `max`. Other Hermes levels map to the nearest supported level, so `medium` runs as `high` and `xhigh` runs as `max`. If you do not set a reasoning level, each model uses its default.
